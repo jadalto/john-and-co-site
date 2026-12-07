@@ -731,3 +731,23 @@ body.is-private main { padding-top: 34px; }
   .hf-brand .hf-wordmark { width: 290px; }
   .hf-brand .hf-legal { font-size: 8.9px; }
 }
+
+/* OMNI 5.0 (Dec 7 2026): status table, footer note, model steps */
+.table-wrap { overflow-x: auto; margin-top: 26px; }
+.status-table { width: 100%; max-width: 960px; border-collapse: collapse; background: #fff; }
+.status-table caption { text-align: left; font-weight: 800; padding: 0 0 10px; }
+.status-table th, .status-table td { text-align: left; vertical-align: top; padding: 14px 16px; border: 1px solid var(--line); }
+.status-table th[scope="row"] { width: 28%; font-weight: 700; }
+.status-table thead th { background: var(--cream); }
+.model-steps { padding-left: 1.3rem; } .model-steps li { margin: 10px 0; }
+.footer-note { font-size: .88rem; line-height: 1.55; max-width: 52ch; opacity: .92; }
+/* OMNI 5.0: one more primary-nav item (Anderson Model); keep compact header up to 1499px */
+@media (max-width: 1499px) and (min-width: 1280px) {
+  .site-header, .site-header.solid, .site-header.scrolled { padding-inline: 28px; }
+  .site-nav { gap: 14px; }
+  .site-nav a { font-size: .8rem; }
+  .nav-cta { padding: 0 14px; }
+}
+@media (max-width: 1279px) and (min-width: 941px) {
+  .hf-brand .hf-wordmark { width: clamp(118px, calc(100vw - 960px), 236px); }
+}
